@@ -1,0 +1,17 @@
+{
+  "name": "ai-inventory-management",
+  "version": "1.0.0",
+  "description": "AI-Powered Inventory Management System",
+  "main": "server/start.js",
+  "scripts": {
+    "start": "cd server && npm start",
+    "dev": "cd server && npm run dev",
+    "install-deps": "cd server && npm install",
+    "seed": "cd server && npm run seed",
+    "setup": "npm run install-deps && npm run seed",
+    "quick-start": "npm run setup && npm start"
+  },
+  "keywords": ["inventory", "ai", "management", "education"],
+  "author": "",
+  "license": "MIT"
+}
